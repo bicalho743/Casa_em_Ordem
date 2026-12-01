@@ -8,7 +8,11 @@ Site 100% estático (HTML/CSS/JS puro). Detalhes do produto e do funil: ver `REA
 _Atualizado em 2026-11-30. Este arquivo foi criado nesta data a partir do histórico do git
 (não havia CLAUDE.md antes); itens marcados "a confirmar" não estão registrados em lugar nenhum do repo._
 
-**Último trabalho (19–21/11/2026):**
+**30/11/2026:** criado este CLAUDE.md; README corrigido (nome do repo e links `file:///` de outro
+computador trocados por links relativos); removido `temp_conv.html` (cópia idêntica de
+`pdfs/envolva-a-familia.html`).
+
+**Antes disso (19–21/11/2026):**
 - Quiz sincronizado: R$ 49,90, Meta Pixel, timer evergreen, UTMs, carrossel; ZIP na jornada.
 - LP: carrossel com páginas reais, garantia de 7 dias clara, novo e-mail de contato.
 - Removido o pixel 26860613193616264 (de outra conta) da LP e do quiz.
@@ -18,9 +22,8 @@ _Atualizado em 2026-11-30. Este arquivo foi criado nesta data a partir do histó
 **Pendente:**
 - [ ] Confirmar onde roda o receptor do webhook da Kiwify → API de Conversões da Meta
       (o quiz manda fbc/fbp/user agent em s1/s2/s3 no checkout, mas o servidor não está neste repo). _a confirmar_
-- [ ] README desatualizado: cita o repo `bicalho743/casa-em-ordem` e a pasta `casa-em-ordem-quiz1`;
-      o real é `bicalho743/Casa_em_Ordem` e `casa-em-ordem-quiz/`.
-- [ ] `temp_conv.html` na raiz parece arquivo temporário e é publicado pelo deploy. Decidir se apaga.
+- [ ] Conferir se `vidaemmetodo.com.br/casa-em-ordem/temp_conv.html` sumiu do servidor após o deploy
+      (o FTP deploy pode não apagar arquivos remotos; se continuar lá, apagar pelo painel da Locaweb).
 - [ ] Branch `master` está obsoleto (todo contido em `main`). Pode ser apagado no GitHub.
 
 **Depende do dono:**

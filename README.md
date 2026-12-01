@@ -8,7 +8,7 @@ Este repositório contém todo o ecossistema de vendas, captura e entrega do pro
 
 ## 🔗 Informações de Publicação e URLs
 
-O projeto está configurado para publicação via **GitHub Actions (FTP Deploy Locaweb)** no repositório `bicalho743/casa-em-ordem`.
+O projeto está configurado para publicação via **GitHub Actions (FTP Deploy Locaweb)** no repositório `bicalho743/Casa_em_Ordem`.
 
 - **Funil / Quiz de Diagnóstico Principal:** [vidaemmetodo.com.br/casa-em-ordem-quiz/](https://vidaemmetodo.com.br/casa-em-ordem-quiz/)
 - **Landing Page Principal:** [vidaemmetodo.com.br/casa-em-ordem/](https://vidaemmetodo.com.br/casa-em-ordem/)
@@ -20,7 +20,7 @@ O projeto está configurado para publicação via **GitHub Actions (FTP Deploy L
 
 O ecossistema é composto por três páginas principais integradas:
 
-### 1. Landing Page Principal ([index.html](file:///c:/PROJETOS%20DIGITAIS/TAMARA/casa%20em%20ordem/index.html))
+### 1. Landing Page Principal ([index.html](index.html))
 Uma página de vendas direta de alta conversão estruturada com design moderno (Nunito/Lora, tons de verde e coral).
 * **Seções:**
   * **Hero (Destaque):** Título chamativo, mockup do produto e citação inspiradora.
@@ -32,7 +32,7 @@ Uma página de vendas direta de alta conversão estruturada com design moderno (
   * **FAQ:** Acordeões iterativos em Javascript vanilla para sanar dúvidas frequentes.
 * **Pixel do Facebook:** Rastreia os eventos padrão `PageView` e `ViewContent` (Pixel ID: `3613700275452878`, "Casa em ordem").
 
-### 2. Quiz de Diagnóstico ([casa-em-ordem-quiz/index.html](file:///c:/PROJETOS%20DIGITAIS/TAMARA/casa%20em%20ordem/casa-em-ordem-quiz/index.html))
+### 2. Quiz de Diagnóstico ([casa-em-ordem-quiz/index.html](casa-em-ordem-quiz/index.html))
 Um funil de vendas baseado em perguntas interativas e diagnóstico personalizado que eleva a intenção de compra.
 * **Perguntas:**
   1. *Hoje, sua casa te dá mais paz ou mais peso?*
@@ -45,7 +45,7 @@ Um funil de vendas baseado em perguntas interativas e diagnóstico personalizado
 * **UTM Persistence:** Script que captura os parâmetros de rastreamento (`utm_source`, `utm_medium`, `utm_campaign`, etc.) da URL e os armazena no `sessionStorage` para inseri-los dinamicamente no link final do checkout.
 * **Pixel do Facebook:** Rastreia `PageView`, `Lead` (quando o diagnóstico é gerado) e `InitiateCheckout` (quando o usuário clica para ir ao checkout).
 
-### 3. Área Exclusiva / Painel de Downloads ([jornada-exclusiva-ceo2026/index.html](file:///c:/PROJETOS%20DIGITAIS/TAMARA/casa%20em%20ordem/jornada-exclusiva-ceo2026/index.html))
+### 3. Área Exclusiva / Painel de Downloads ([jornada-exclusiva-ceo2026/index.html](jornada-exclusiva-ceo2026/index.html))
 A área pós-compra do cliente, onde ele faz o download dos materiais.
 * **Painel Interativo:** Sidebar de navegação dividida por categorias.
 * **Gamificação / Controle:** Possui uma barra de progresso dinâmica em JS que monitora os arquivos baixados e exibe a mensagem (ex: `"X de 17 materiais baixados"`), salvando o status de progresso localmente no navegador do usuário.
@@ -59,47 +59,47 @@ O produto entregue é composto por **17 arquivos práticos em PDF** (com corresp
 
 ### 📋 Guias Principais (Rotinas)
 * **Plano A — Casa em Ordem (Rotina Corrida):** Guia estratégico de rotina doméstica voltado para quem trabalha fora e tem pouco tempo durante o dia.
-  * [Visualizar PDF](file:///c:/PROJETOS%20DIGITAIS/TAMARA/casa%20em%20ordem/pdfs/plano-a-casa-em-ordem.pdf) | [Versão HTML](file:///c:/PROJETOS%20DIGITAIS/TAMARA/casa%20em%20ordem/pdfs/plano-a-casa-em-ordem.html)
+  * [Visualizar PDF](pdfs/plano-a-casa-em-ordem.pdf) | [Versão HTML](pdfs/plano-a-casa-em-ordem.html)
 * **Plano B — Casa Organizada (Rotina Flexível):** Guia estratégico voltado para quem trabalha ou passa o dia em casa, distribuindo micro-tarefas.
-  * [Visualizar PDF](file:///c:/PROJETOS%20DIGITAIS/TAMARA/casa%20em%20ordem/pdfs/plano-b-casa-organizada.pdf) | [Versão HTML](file:///c:/PROJETOS%20DIGITAIS/TAMARA/casa%20em%20ordem/pdfs/plano-b-casa-organizada.html)
+  * [Visualizar PDF](pdfs/plano-b-casa-organizada.pdf) | [Versão HTML](pdfs/plano-b-casa-organizada.html)
 
 ### 🧹 Limpeza e Organização
 * **Cards de Limpeza:** Fichas recortáveis com tarefas práticas.
-  * [Visualizar PDF](file:///c:/PROJETOS%20DIGITAIS/TAMARA/casa%20em%20ordem/pdfs/cards-de-limpeza.pdf) | [Versão HTML](file:///c:/PROJETOS%20DIGITAIS/TAMARA/casa%20em%20ordem/pdfs/cards-de-limpeza.html)
+  * [Visualizar PDF](pdfs/cards-de-limpeza.pdf) | [Versão HTML](pdfs/cards-de-limpeza.html)
 * **Planejamento de Limpeza Completo:** Roteiro geral da faxina doméstica.
-  * [Visualizar PDF](file:///c:/PROJETOS%20DIGITAIS/TAMARA/casa%20em%20ordem/pdfs/limpeza-completo.pdf) | [Versão HTML](file:///c:/PROJETOS%20DIGITAIS/TAMARA/casa%20em%20ordem/pdfs/limpeza-completo.html)
+  * [Visualizar PDF](pdfs/limpeza-completo.pdf) | [Versão HTML](pdfs/limpeza-completo.html)
 * **Organização por Cômodos:** Divisão sistemática de arrumação ambiente por ambiente.
-  * [Visualizar PDF](file:///c:/PROJETOS%20DIGITAIS/TAMARA/casa%20em%20ordem/pdfs/organizacao-por-comodos.pdf) | [Versão HTML](file:///c:/PROJETOS%20DIGITAIS/TAMARA/casa%20em%20ordem/pdfs/organizacao-por-comodos.html)
+  * [Visualizar PDF](pdfs/organizacao-por-comodos.pdf) | [Versão HTML](pdfs/organizacao-por-comodos.html)
 * **Roteiro 15 Minutos Salva-Vidas:** Lista de tarefas urgentes de manutenção para dias corridos.
-  * [Visualizar PDF](file:///c:/PROJETOS%20DIGITAIS/TAMARA/casa%20em%20ordem/pdfs/roteiro-15min.pdf) | [Versão HTML](file:///c:/PROJETOS%20DIGITAIS/TAMARA/casa%20em%20ordem/pdfs/roteiro-15min.html)
+  * [Visualizar PDF](pdfs/roteiro-15min.pdf) | [Versão HTML](pdfs/roteiro-15min.html)
 
 ### 🥦 Alimentação e Compras
 * **Cardápio de Refeições:** Planejamento alimentar semanal.
-  * [Visualizar PDF](file:///c:/PROJETOS%20DIGITAIS/TAMARA/casa%20em%20ordem/pdfs/cardapio-refeicoes.pdf) | [Versão HTML](file:///c:/PROJETOS%20DIGITAIS/TAMARA/casa%20em%20ordem/pdfs/cardapio-refeicoes.html)
+  * [Visualizar PDF](pdfs/cardapio-refeicoes.pdf) | [Versão HTML](pdfs/cardapio-refeicoes.html)
 * **Lista de Compras:** Template estruturado por categorias de supermercado.
-  * [Visualizar PDF](file:///c:/PROJETOS%20DIGITAIS/TAMARA/casa%20em%20ordem/pdfs/lista-de-compras.pdf) | [Versão HTML](file:///c:/PROJETOS%20DIGITAIS/TAMARA/casa%20em%20ordem/pdfs/lista-de-compras.html)
+  * [Visualizar PDF](pdfs/lista-de-compras.pdf) | [Versão HTML](pdfs/lista-de-compras.html)
 * **Controle de Despensa:** Tabela de inventário de alimentos não perecíveis.
-  * [Visualizar PDF](file:///c:/PROJETOS%20DIGITAIS/TAMARA/casa%20em%20ordem/pdfs/controle-despensa.pdf) | [Versão HTML](file:///c:/PROJETOS%20DIGITAIS/TAMARA/casa%20em%20ordem/pdfs/controle-despensa.html)
+  * [Visualizar PDF](pdfs/controle-despensa.pdf) | [Versão HTML](pdfs/controle-despensa.html)
 * **Controle do Freezer:** Controle visual de itens congelados com data de validade.
-  * [Visualizar PDF](file:///c:/PROJETOS%20DIGITAIS/TAMARA/casa%20em%20ordem/pdfs/controle-freezer.pdf) | [Versão HTML](file:///c:/PROJETOS%20DIGITAIS/TAMARA/casa%20em%20ordem/pdfs/controle-freezer.html)
+  * [Visualizar PDF](pdfs/controle-freezer.pdf) | [Versão HTML](pdfs/controle-freezer.html)
 
 ### 📅 Agendas e Planners
 * **Agenda Diária:** Estruturação das horas e prioridades do dia.
-  * [Visualizar PDF](file:///c:/PROJETOS%20DIGITAIS/TAMARA/casa%20em%20ordem/pdfs/agenda-diaria.pdf) | [Versão HTML](file:///c:/PROJETOS%20DIGITAIS/TAMARA/casa%20em%20ordem/pdfs/agenda-diaria.html)
+  * [Visualizar PDF](pdfs/agenda-diaria.pdf) | [Versão HTML](pdfs/agenda-diaria.html)
 * **Agenda Semanal:** Visão holística das obrigações da semana.
-  * [Visualizar PDF](file:///c:/PROJETOS%20DIGITAIS/TAMARA/casa%20em%20ordem/pdfs/agenda-semanal.pdf) | [Versão HTML](file:///c:/PROJETOS%20DIGITAIS/TAMARA/casa%20em%20ordem/pdfs/agenda-semanal.html)
+  * [Visualizar PDF](pdfs/agenda-semanal.pdf) | [Versão HTML](pdfs/agenda-semanal.html)
 * **Agenda Mensal:** Planejamento em perspectiva macro.
-  * [Visualizar PDF](file:///c:/PROJETOS%20DIGITAIS/TAMARA/casa%20em%20ordem/pdfs/agenda-mensal.pdf) | [Versão HTML](file:///c:/PROJETOS%20DIGITAIS/TAMARA/casa%20em%20ordem/pdfs/agenda-mensal.html)
+  * [Visualizar PDF](pdfs/agenda-mensal.pdf) | [Versão HTML](pdfs/agenda-mensal.html)
 
 ### 🎯 Extras e Engajamento
 * **Desafio dos 30 Dias:** Rotina de pequenas tarefas diárias para construção de novos hábitos.
-  * [Visualizar PDF](file:///c:/PROJETOS%20DIGITAIS/TAMARA/casa%20em%20ordem/pdfs/desafio-30-dias.pdf) | [Versão HTML](file:///c:/PROJETOS%20DIGITAIS/TAMARA/casa%20em%20ordem/pdfs/desafio-30-dias.html)
+  * [Visualizar PDF](pdfs/desafio-30-dias.pdf) | [Versão HTML](pdfs/desafio-30-dias.html)
 * **Rotina do Pet:** Controle veterinário, alimentar e de cuidados de animais domésticos.
-  * [Visualizar PDF](file:///c:/PROJETOS%20DIGITAIS/TAMARA/casa%20em%20ordem/pdfs/rotina-pet.pdf) | [Versão HTML](file:///c:/PROJETOS%20DIGITAIS/TAMARA/casa%20em%20ordem/pdfs/rotina-pet.html)
+  * [Visualizar PDF](pdfs/rotina-pet.pdf) | [Versão HTML](pdfs/rotina-pet.html)
 * **Manual Planner Organizer (Envolva a Família):** Guia sobre como engajar outros membros da residência na divisão de tarefas.
-  * [Visualizar PDF](file:///c:/PROJETOS%20DIGITAIS/TAMARA/casa%20em%20ordem/pdfs/envolva-a-familia.pdf) | [Versão HTML](file:///c:/PROJETOS%20DIGITAIS/TAMARA/casa%20em%20ordem/pdfs/envolva-a-familia.html)
+  * [Visualizar PDF](pdfs/envolva-a-familia.pdf) | [Versão HTML](pdfs/envolva-a-familia.html)
 * **Kit de Etiquetas:** Modelos de identificação e classificação de potes e organizadores.
-  * [Visualizar PDF](file:///c:/PROJETOS%20DIGITAIS/TAMARA/casa%20em%20ordem/pdfs/kit-de-etiquetas.pdf) | [Versão HTML](file:///c:/PROJETOS%20DIGITAIS/TAMARA/casa%20em%20ordem/pdfs/kit-de-etiquetas.html)
+  * [Visualizar PDF](pdfs/kit-de-etiquetas.pdf) | [Versão HTML](pdfs/kit-de-etiquetas.html)
 
 *(Nota: Os PDFs brutos originais e atualizados também estão salvos de forma redundante nos diretórios `/Casa em ordem` e `/PDFs atualizados`).*
 
@@ -118,6 +118,8 @@ O produto entregue é composto por **17 arquivos práticos em PDF** (com corresp
 ## 🗺️ Status Atual do Projeto (Ponto em que está)
 
 O projeto está em **estágio operacional maduro** (Pronto para Tráfego Pago).
+
+> Pendências e último trabalho feito: ver a seção "Onde paramos" do [CLAUDE.md](CLAUDE.md).
 
 1. **Código e Interface:**
    - Páginas de vendas (`index.html`) e quiz de diagnóstico (`casa-em-ordem-quiz/index.html`) totalmente programadas em HTML/CSS sem frameworks externos, garantindo velocidade máxima de carregamento (essencial para campanhas de anúncios).
