@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Pagamento aprovado · Recheios sem Fogo</title>
+<script>
+/* ==== PREENCHER ANTES DE PUBLICAR ====
+   Página de aceite do UPSELL DE 1 CLIQUE da Kiwify.
+   Na Kiwify: produto "Recheios sem Fogo" → Configurações → página de obrigado / upsell →
+   https://vidaemmetodo.com.br/recheios-sem-fogo/obrigado/
+   O botão "Sim" e o "Não" vêm do GERADOR DE UPSELL da Kiwify: cole o código gerado no lugar marcado mais abaixo.
+   A entrega do caderno e o evento Purchase são feitos pela própria Kiwify (não repetir aqui). */
+window.CONFIG = {
+  pixel:    "1222589366778416",   // mesmo ID da página de vendas
+  whatsapp: "55DDDNUMERO"
+};
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root { --ink:#2b1d1a; --mut:#6e5a55; --berry:#b4314f; --soft:#fceef1; --choco:#3a2420; --cta:#16a34a; --cta2:#0f7a37; --line:#efe3e5; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:"Nunito Sans",Arial,sans-serif; color:var(--ink); font-size:17px; line-height:1.5; }
+  .wrap { max-width:560px; margin:0 auto; padding:0 22px; }
+  .ok { background:#f0fbf4; color:#14532d; text-align:center; padding:14px 16px; font-size:15px; font-weight:700; }
+  .ok span { display:block; font-weight:400; font-size:14px; }
+  h1, h2 { font-family:"Fraunces",Georgia,serif; font-weight:700; line-height:1.15; }
+  h1 { font-size:30px; margin:28px 0 10px; }
+  .eyebrow { font-size:12px; font-weight:800; letter-spacing:1.5px; color:var(--berry); text-transform:uppercase; margin-top:26px; }
+  .mut { color:var(--mut); }
+  .card { border:2.5px solid var(--berry); border-radius:20px; padding:20px; margin:20px 0; box-shadow:0 10px 30px rgba(180,49,79,.13); }
+  .card h2 { font-size:22px; margin:0 0 12px; }
+  .ck { display:flex; gap:10px; font-size:15px; margin:0 0 10px; }
+  .ck b { color:var(--cta); }
+  .preco { display:flex; align-items:flex-end; gap:8px; margin:10px 0 4px; }
+  .preco b { font-family:"Fraunces",serif; font-size:40px; line-height:1; }
+  .preco span { font-size:14px; color:var(--mut); }
+  .gerador { margin:16px 0 0; }
+  .aviso-dev { border:2px dashed #e0b24a; background:#fffbea; color:#7c5800; border-radius:12px; padding:14px; font-size:14px; }
+  .nota { font-size:14px; color:var(--mut); text-align:center; }
+  footer { text-align:center; font-size:12px; color:#8a7a75; padding:30px 22px 40px; }
+</style>
+</head>
+<body>
+<div class="ok">✔ Pagamento aprovado. Obrigada pela compra!<span>O acesso ao seu caderno chega no e-mail, pela Kiwify.</span></div>
+<main class="wrap">
+  <div class="eyebrow">Oferta só desta página</div>
+  <h1>Agora que você tem os recheios, que tal montar um bent cake?</h1>
+  <p class="mut">O bolo de topo inclinado, o “tortinho”, explicado passo a passo e com os recheios firmes do seu caderno.</p>
+
+  <div class="card">
+    <h2>Apostila Bent Cake sem Mistério (PDF)</h2>
+    <div class="ck"><b>✔</b><div>O passo a passo completo do bent cake</div></div>
+    <div class="ck"><b>✔</b><div>Corte em cunha, apoio por dentro, cobertura e transporte</div></div>
+    <div class="ck"><b>✔</b><div>Tabela de erros comuns e como evitar</div></div>
+    <div class="preco"><b>R$ 14,90</b><span>pagamento único</span></div>
+
+    <div class="gerador">
+      <!-- ===== COLE AQUI o código do GERADOR DE UPSELL da Kiwify (botões "Sim" e "Não") ===== -->
+      <div class="aviso-dev" id="aviso-dev">Espaço do código do gerador de upsell da Kiwify. Este aviso some sozinho quando o código for colado.</div>
+      <!-- ===== FIM do código da Kiwify ===== -->
+    </div>
+  </div>
+
+  <p class="nota">No cartão, é só tocar em “Sim”: não precisa digitar o cartão de novo. No Pix, aparece um novo código para pagar.</p>
+  <p class="nota">Dúvidas? <a id="zap" href="#">Chame no WhatsApp</a> ou escreva para contato@candeiatec.com.br.</p>
+</main>
+<footer>Vida em Método · produto da Candeia Tec</footer>
+<script>
+(function () {
+  var c = window.CONFIG;
+  // Só PageView: o Purchase (do caderno e do upsell) é enviado pela Kiwify, com o Pixel cadastrado no produto.
+  if (/^\d{10,}$/.test(c.pixel)) {
+    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    fbq("init", c.pixel); fbq("track", "PageView");
+  }
+  var zap = document.getElementById("zap");
+  zap.href = "https://wa.me/" + c.whatsapp + "?text=" + encodeURIComponent("Oi! Comprei o Recheios sem Fogo e preciso de ajuda.");
+  // esconde o aviso quando o código da Kiwify já estiver colado
+  var g = document.querySelector(".gerador");
+  if (g.children.length > 1) document.getElementById("aviso-dev").style.display = "none";
+})();
+</script>
+</body>
+</html>
