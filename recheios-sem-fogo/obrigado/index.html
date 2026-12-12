@@ -61,6 +61,10 @@ window.CONFIG = {
     <div class="gerador">
       <!-- ===== COLE AQUI o código do GERADOR DE UPSELL da Kiwify (botões "Sim" e "Não") ===== -->
       <div class="aviso-dev" id="aviso-dev">Espaço do código do gerador de upsell da Kiwify. Este aviso some sozinho quando o código for colado.</div>
+      <div id="kiwify-upsell-1s0M7nJ" data-upsell-url="" data-downsell-url="" style="--kiwify-upsell-accept-bg:#2563eb;--kiwify-upsell-accept-color:#FFFFFF">
+          <button id="kiwify-upsell-trigger-1s0M7nJ">Sim, quero a apostila por R$ 14,90</button>
+          <div id="kiwify-upsell-cancel-trigger-1s0M7nJ">Não, obrigada. Quero só o meu caderno</div>
+        </div><script src="https://snippets.kiwify.com/upsell-v2/upsell.min.js"></script>
       <!-- ===== FIM do código da Kiwify ===== -->
     </div>
   </div>
@@ -79,6 +83,7 @@ window.CONFIG = {
   }
   var zap = document.getElementById("zap");
   zap.href = "https://wa.me/" + c.whatsapp + "?text=" + encodeURIComponent("Oi! Comprei o Recheios sem Fogo e preciso de ajuda.");
+  if (!/^\d{10,}$/.test(c.whatsapp)) zap.parentNode.innerHTML = "Dúvidas? Escreva para contato@candeiatec.com.br.";
   // esconde o aviso quando o código da Kiwify já estiver colado
   var g = document.querySelector(".gerador");
   if (g.children.length > 1) document.getElementById("aviso-dev").style.display = "none";
