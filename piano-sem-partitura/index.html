@@ -1,12 +1,14 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <!-- PUBLICADA em 15/12/2026 com o "sim" do CEO (via Diretor Geral): vidaemmetodo.com.br/piano-sem-partitura/ -->
+<!-- Fotos (15/12/2026): Unsplash, licença gratuita de uso comercial. topo: Jordan Whitfield (eAYO8vKNeFQ); casa: Sven Brandsma (oxP0veO6pWk, recortada sem os porta-retratos); hinos: Mick Haupt (7UWMKBlY_4w). Mockup do caderno: capa própria. -->
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Primeiros Passos no Piano · plano de 21 dias pelo nome das notas</title>
 <meta name="description" content="Primeiros Passos no Piano: plano de 21 dias, 15 minutos por dia, para tocar piano ou teclado pelo nome das notas. Seguindo o plano, a primeira música já no 5º dia. Satisfação garantida ou o seu dinheiro de volta em 7 dias. R$ 14,90.">
 <meta property="og:title" content="Primeiros Passos no Piano">
+<meta property="og:image" content="https://vidaemmetodo.com.br/piano-sem-partitura/img/og.jpg">
 <meta property="og:description" content="Plano de 21 dias pelo nome das notas, sem partitura. Qualquer um consegue, seguindo o plano. R$ 14,90.">
 <script>
 /* ==== PUBLICADA em 15/12/2026 ====
@@ -36,9 +38,25 @@ window.CONFIG = {
 
   .hero { background:var(--navy); color:#c9d6e6; padding:32px 0 36px; }
   .hero .eyebrow { color:var(--gold); margin-top:18px; }
-  .teclas { display:flex; gap:3px; height:64px; border-radius:10px; overflow:hidden; }
-  .teclas i { flex:1; background:#fff; border-radius:0 0 4px 4px; }
-  .teclas i.d { background:var(--gold); }
+  .foto { position:relative; border-radius:20px; overflow:hidden; margin:16px 0 18px; background:#2a1d14; box-shadow:0 14px 34px rgba(0,0,0,.28); }
+  .foto img { display:block; width:100%; aspect-ratio:5/4; height:auto; object-fit:cover; object-position:50% 82%; }
+  .foto .leg { position:absolute; left:0; right:0; bottom:0; padding:28px 16px 12px; background:linear-gradient(180deg,transparent,rgba(15,34,56,.85)); color:#fff; font-size:14px; font-weight:700; }
+  .ilus { position:absolute; right:10px; top:10px; background:rgba(20,26,38,.62); color:#fff; font-size:11px; font-weight:600; padding:3px 8px; border-radius:99px; z-index:2; }
+  .mock { position:relative; background:linear-gradient(160deg,#f6eedd,#e9dcc0); border-radius:20px; padding:30px 18px 26px; display:flex; justify-content:center; align-items:center; margin:0 0 20px; overflow:hidden; }
+  .mock .livro { position:relative; width:47%; transform:rotate(-5deg); border-radius:3px 9px 9px 3px; overflow:hidden; box-shadow:-2px 0 0 #c9b48c, 10px 16px 28px rgba(60,40,10,.35); z-index:2; }
+  .mock .livro img { display:block; width:100%; height:auto; }
+  .mock .livro::after { content:""; position:absolute; left:0; top:0; bottom:0; width:9px; background:linear-gradient(90deg,rgba(0,0,0,.28),rgba(255,255,255,.12),transparent); }
+  .mock .pag { width:46%; margin-left:-5%; transform:rotate(4deg); background:#fffdf7; border-radius:6px; padding:14px 12px; box-shadow:8px 14px 24px rgba(60,40,10,.25); font-size:11.5px; line-height:1.5; color:var(--ink); }
+  .mock .pag b { display:block; font-family:"Fraunces",serif; color:var(--blue); font-size:13px; margin:0 0 6px; }
+  .mock .pag .nt { font-family:Consolas,"Courier New",monospace; background:var(--soft); border-radius:5px; padding:6px 7px; margin:6px 0; white-space:nowrap; overflow:hidden; font-size:11px; }
+  .mock .pag i { display:block; height:6px; background:#e7ecf2; border-radius:3px; margin:5px 0; }
+  .mock .selo { position:absolute; left:12px; bottom:10px; font-size:11px; color:#7a6a4a; font-weight:700; }
+  .casa { position:relative; border-radius:18px; overflow:hidden; margin:22px 0 0; }
+  .casa img { display:block; width:100%; aspect-ratio:3/4; height:auto; object-fit:cover; }
+  .bfoto { position:relative; border-radius:14px; overflow:hidden; margin:-6px -6px 14px; }
+  .bfoto img { display:block; width:100%; aspect-ratio:16/10; height:auto; object-fit:cover; }
+  .bfoto .mini { position:absolute; left:12px; bottom:12px; width:24%; border-radius:3px 6px 6px 3px; box-shadow:0 -4px 16px rgba(0,0,0,.35); }
+  .selo-bump { display:inline-block; background:var(--gold); color:var(--navy); font-size:11px; font-weight:800; letter-spacing:1px; text-transform:uppercase; border-radius:99px; padding:4px 10px; margin:0 0 8px; }
   .botao { display:block; width:100%; background:var(--cta); color:#fff; text-align:center; font-weight:800; font-size:19px; letter-spacing:.3px; padding:16px 18px; border-radius:14px; text-decoration:none; box-shadow:0 4px 0 var(--cta2); margin:18px 0 0; }
   .botao small { display:block; font-weight:400; font-size:14px; color:#e8fbef; letter-spacing:0; }
   .trust { display:flex; justify-content:center; gap:16px; flex-wrap:wrap; margin-top:14px; font-size:13px; }
@@ -110,9 +128,9 @@ window.CONFIG = {
 
 <header class="hero">
   <div class="wrap">
-    <div class="teclas"><i class="d"></i><i></i><i class="d"></i><i></i><i class="d"></i><i></i><i></i><i></i><i></i><i></i></div>
-    <div class="eyebrow">Primeiros Passos no Piano · teclado ou piano</div>
+    <div class="eyebrow" style="margin-top:4px">Primeiros Passos no Piano · teclado ou piano</div>
     <h1>Travou na partitura? Plano de 21 dias pelo nome das notas</h1>
+    <div class="foto"><img src="img/topo.jpg" width="1080" height="1350" alt="Mãos tocando piano em casa, com luz da janela"><span class="ilus">Imagem ilustrativa</span><div class="leg">15 minutos por dia, no piano de casa ou no teclado</div></div>
     <p style="margin:0 0 10px">15 minutos por dia, um treino por dia. Seguindo o plano, a sua primeira música, o Hino da Alegria, sai já no <b style="color:#fff">5º dia</b>. No 10º, as duas mãos juntas. No 21º, hinos com melodia e acorde. <b style="color:#fff">Qualquer um consegue, seguindo o plano.</b></p>
     <p style="margin:0;font-size:15px">Cada música vem escrita como você fala: Mi, Mi, Fá, Sol… com o número do dedo. Sem partitura.</p>
     <a class="botao comprar" href="#oferta">QUERO COMEÇAR<small>R$ 14,90 · pagamento único</small></a>
@@ -125,6 +143,11 @@ window.CONFIG = {
     <div class="eyebrow">Como funciona</div>
     <h2>Sem partitura: nome da nota + número do dedo</h2>
     <div class="video" id="video"></div>
+    <div class="mock">
+      <div class="livro"><img src="img/caderno.jpg" width="480" height="720" alt="Capa do caderno Primeiros Passos no Piano" loading="lazy"></div>
+      <div class="pag"><b>Dia 5 · Hino da Alegria</b>Mão direita em Dó. Toque devagar, dizendo o nome da nota:<div class="nt">Mi Mi Fá Sol | Sol Fá Mi Ré</div><i></i><i style="width:80%"></i><i style="width:60%"></i><div class="nt">Dó Dó Ré Mi | Mi— Ré Ré—</div><i style="width:70%"></i></div>
+      <span class="selo">O caderno em PDF · ilustração do material</span>
+    </div>
     <div class="folha">
       <div class="tit">Trecho do caderno · Dia 5: sua primeira música, Hino da Alegria (Beethoven, domínio público)</div>
       <div class="nt">Mi Mi Fá Sol | Sol Fá Mi Ré<br>Dó Dó Ré Mi | Mi— Ré Ré—</div>
@@ -134,6 +157,7 @@ window.CONFIG = {
     <div class="item"><div class="ic"><svg class="i"><use href="#i-book"/></svg></div><div><b>Caderno em PDF</b><span>Postura, como achar o Dó, posição das mãos, as notas pelo nome e os acordes de Dó, Fá e Sol.</span></div></div>
     <div class="item"><div class="ic"><svg class="i"><use href="#i-music"/></svg></div><div><b>6 melodias, todas de domínio público</b><span>Hino da Alegria, Jingle Bells, Brilha, Brilha, Estrelinha, Parabéns a Você (só a melodia) e os hinos Michael, Row the Boat Ashore e Alegria ao Mundo.</span></div></div>
     <div class="item" style="margin:0"><div class="ic"><svg class="i"><use href="#i-check"/></svg></div><div><b>Funciona no teclado ou no piano</b><span>Um teclado simples de 61 teclas já serve. Não precisa de partitura nem de professor ao lado.</span></div></div>
+    <div class="casa"><img src="img/casa.jpg" width="810" height="1080" alt="Piano de madeira na sala de casa" loading="lazy"><span class="ilus">Imagem ilustrativa</span></div>
   </div>
 </section>
 
@@ -164,6 +188,8 @@ window.CONFIG = {
       <a class="botao comprar" href="#oferta">QUERO COMEÇAR<small>Pix ou cartão</small></a>
     </div>
     <div class="card" style="border:1.5px solid var(--line);box-shadow:none">
+      <div class="bfoto"><img src="img/hinos.jpg" width="900" height="620" alt="Hinário aberto sobre o piano" loading="lazy"><span class="ilus">Imagem ilustrativa</span><img class="mini" src="img/capa-hinos.jpg" width="480" height="720" alt="Capa do Hinos de Sempre no Piano" loading="lazy"></div>
+      <span class="selo-bump">Opcional no pagamento</span><br>
       <b style="font-family:Fraunces,serif;font-size:20px">Quer os hinos também?</b>
       <p style="margin:6px 0 0;font-size:15px;color:var(--mut)">Na página de pagamento aparece uma caixinha opcional: <b>Hinos de Sempre no Piano</b> (R$ 9,90). São 6 hinos em domínio público (5 deles não estão no caderno), com as notas pelo nome e os acordes, sem letra. Marque só se quiser.</p>
       <div class="hinos"><span>Noite Feliz</span><span>Sublime Graça</span><span>Doxologia</span><span>Hino à Alegria</span><span>Jesus Me Ama</span><span>Quando os Santos</span></div>
