@@ -21,7 +21,7 @@ jobs:
         password: ${{ secrets.PASS }}
         localDir: "."
         remoteDir: "public_html/casa-em-ordem"
-        options: "-x ^recheios-sem-fogo/ -x ^conservas-de-geladeira/"
+        options: "-x ^recheios-sem-fogo/ -x ^conservas-de-geladeira/ -x ^dinheiro-em-ordem/"
 
     - name: FTP Deploy Quiz Subdomain
       uses: locaweb/ftp-deploy@1.0.0
@@ -49,3 +49,12 @@ jobs:
         password: ${{ secrets.PASS }}
         localDir: "conservas-de-geladeira"
         remoteDir: "public_html/conservas-de-geladeira"
+
+    - name: FTP Deploy Dinheiro em Ordem
+      uses: locaweb/ftp-deploy@1.0.0
+      with:
+        host: ${{ secrets.HOST }} 
+        user: ${{ secrets.USER }}
+        password: ${{ secrets.PASS }}
+        localDir: "dinheiro-em-ordem"
+        remoteDir: "public_html/dinheiro-em-ordem"
