@@ -14,7 +14,6 @@
    Botões "Sim" e "Não": código do gerador de upsell da Kiwify para o produto Tocar e Cantar (checkout x413Tha), mais abaixo.
    Sem aulas em vídeo: elas não estão gravadas. A entrega e o Purchase são feitos pela Kiwify (não repetir aqui). */
 window.CONFIG = {
-  pixel:    "2928692370820724", // Pixel Piano Facil, 15/12/2026
   whatsapp: "5531987421112"
 };
 </script>
@@ -86,11 +85,7 @@ window.CONFIG = {
 <script>
 (function () {
   var c = window.CONFIG;
-  // Só PageView: o Purchase é enviado pela Kiwify, com o Pixel cadastrado no produto.
-  if (/^\d{10,}$/.test(c.pixel)) {
-    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
-    fbq("init", c.pixel); fbq("track", "PageView");
-  }
+  // SEM Pixel aqui, de propósito (21/12/2026): o endereço desta página traz códigos do comprador. O Purchase é enviado pela Kiwify.
   var zap = document.getElementById("zap");
   zap.href = "https://wa.me/" + c.whatsapp + "?text=" + encodeURIComponent("Oi! Comprei o Primeiros Passos no Piano e preciso de ajuda.");
   if (!/^\d{10,}$/.test(c.whatsapp)) zap.parentNode.innerHTML = "Dúvidas? Escreva para contato@candeiatec.com.br.";

@@ -202,7 +202,7 @@ window.CONFIG = {
       <div class="bfoto"><img src="img/hinos.jpg" width="900" height="620" alt="Hinário aberto sobre o piano" loading="lazy"><span class="ilus">Imagem ilustrativa</span><img class="mini" src="img/capa-hinos.jpg" width="480" height="720" alt="Capa do Hinos de Sempre no Piano" loading="lazy"></div>
       <span class="selo-bump">Opcional no pagamento</span><br>
       <b style="font-family:Fraunces,serif;font-size:20px">Quer os hinos também?</b>
-      <p style="margin:6px 0 0;font-size:15px;color:var(--mut)">Na página de pagamento aparece uma caixinha opcional: <b>Hinos de Sempre no Piano</b> por R$ 9,90 a mais. São 30 hinos pelo nome das notas.</p>
+      <p style="margin:6px 0 0;font-size:15px;color:var(--mut)">Na página de pagamento aparece uma caixinha opcional: <b>Hinos de Sempre no Piano</b> por R$ 9,90 a mais. São 6 hinos em domínio público, com as notas pelo nome e os acordes, sem letra.</p>
     </div>
     <div class="garantia"><svg class="i"><use href="#i-shield"/></svg><div><b>7 dias de garantia</b><br>Se não gostar, devolvemos 100% do valor. Sem perguntas.</div></div>
   </div>
@@ -231,19 +231,48 @@ window.CONFIG = {
   </div>
 </section>
 
-<a class="zap" href="https://wa.me/5531987428641" target="_blank">Falar no WhatsApp</a>
+<a class="zap" id="zap" href="https://wa.me/5531987428641" target="_blank" rel="noopener">Falar no WhatsApp</a>
 
 <footer>
   <div class="wrap">
     Primeiros Passos no Piano<br>
     <a href="#oferta">Comprar agora</a> · 
     <a href="https://wa.me/5531987428641">WhatsApp</a><br>
+    Vida em Método · produto da Candeia Tec<br>
+    Personagens que aparecem nos vídeos podem ter sido criados com IA e são identificados com selo.<br>
+    Este site não é afiliado ao Facebook nem à Meta.<br>
+    <a href="https://candeiatec.com.br/privacidade/">Privacidade</a> · <a href="https://candeiatec.com.br/termos/">Termos</a> · contato@candeiatec.com.br<br>
     © 2026 · Todos os direitos reservados
   </div>
 </footer>
 
 <script>
-/* script original mantido para checkout e pixel */
+/* NÃO APAGAR: este código liga os botões "comprar" ao checkout da Kiwify e envia os eventos ao Pixel. */
+(function () {
+  var c = window.CONFIG;
+  var pixelOk = /^\d{10,}$/.test(c.pixel);
+  if (pixelOk) {
+    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    fbq("init", c.pixel); fbq("track", "PageView");
+    fbq("track", "ViewContent", { content_name: "Primeiros Passos no Piano", content_ids: ["piano-caderno"], content_type: "product", value: 14.90, currency: "BRL" });
+  }
+  // repassa as UTMs do anúncio para o checkout
+  var utm = new URLSearchParams(location.search), passa = new URLSearchParams();
+  ["utm_source","utm_medium","utm_campaign","utm_term","utm_content"].forEach(function (k) { if (utm.get(k)) passa.set(k, utm.get(k)); });
+  var extra = passa.toString();
+  var link = c.checkout + (extra ? (c.checkout.indexOf("?") > -1 ? "&" : "?") + extra : "");
+  document.querySelectorAll(/^https:\/\//.test(c.checkout) ? ".comprar" : ".nada").forEach(function (a) {
+    a.href = link;
+    a.addEventListener("click", function () {
+      if (pixelOk) fbq("track", "InitiateCheckout", { content_name: "Primeiros Passos no Piano", content_ids: ["piano-caderno"], content_type: "product", value: 14.90, currency: "BRL", num_items: 1 });
+    });
+  });
+  var zap = document.getElementById("zap");
+  zap.href = "https://wa.me/" + c.whatsapp + "?text=" + encodeURIComponent("Oi! Tenho uma dúvida sobre o Primeiros Passos no Piano.");
+  if (!/^\d{10,}$/.test(c.whatsapp)) zap.style.display = "none";
+  var v = document.getElementById("video");
+  if (c.video) v.innerHTML = '<iframe src="' + c.video + '" allow="autoplay; fullscreen" allowfullscreen></iframe>'; else v.style.display = "none";
+})();
 </script>
 </body>
 </html>
