@@ -50,6 +50,7 @@ computador trocados por links relativos); removido `temp_conv.html` (cópia idê
 ## Deploy
 
 Push em `main` → GitHub Actions (`.github/workflows/deploy.yml`) → FTP Locaweb:
+`meu-treino-em-dia/` → `public_html/meu-treino-em-dia` (privacidade, termos e ajuda do app; quem edita é a sessão 14);
 raiz → `public_html/casa-em-ordem`, `casa-em-ordem-quiz/` → `public_html/casa-em-ordem-quiz`.
 Ou seja: **todo push em main vai ao ar**.
 
