@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
-<!-- PUBLICADA em 15/12/2026 com o "sim" do CEO (via Diretor Geral): vidaemmetodo.com.br/piano-sem-partitura/ -->
+<!-- Dois planos + pop-up do completo com contador (31/12/2026) -->
 <!-- Fotos (15/12/2026): Unsplash, licença gratuita de uso comercial. topo: Jordan Whitfield (eAYO8vKNeFQ); casa: Sven Brandsma (oxP0veO6pWk, recortada sem os porta-retratos); hinos: Mick Haupt (7UWMKBlY_4w). Mockup do caderno: capa própria. -->
 <head>
 <meta charset="utf-8">
@@ -11,14 +11,18 @@
 <meta property="og:image" content="https://vidaemmetodo.com.br/piano-sem-partitura/img/og.jpg">
 <meta property="og:description" content="Plano de 21 dias pelo nome das notas, sem partitura. Qualquer um consegue, seguindo o plano. R$ 27,00.">
 <script>
-/* ==== PUBLICADA em 15/12/2026 ====
-   Checkout: KIWIFY (conta da Tâmara), com a caixinha (order bump) do hinário R$ 9,90 e o upsell de 1 clique na página obrigado/.
-   Se checkout ficar vazio, os botões só descem até a oferta. */
+/* ==== CONFIGURAÇÃO ====
+   Com rascunho: true, a faixa amarela aparece e nenhum botão sai da página.
+   Sem os 2 links do completo, a página publicada esconde o completo e o pop-up e vende só o caderno. */
 window.CONFIG = {
-  checkout: "https://pay.kiwify.com.br/9vtiqoP", // Kiwify, Primeiros Passos no Piano, R$ 27,00 (bump Hinos já ligado)
-  whatsapp: "5531987428641",    // só números, com 55 e DDD
-  pixel:    "2928692370820724", // Pixel Piano Facil (portfólio tamaraorganiza), 15/12/2026
-  video:    ""                  // link de incorporação do vídeo. Vazio = esconde o player
+  rascunho: false,
+  checkout:              "https://pay.kiwify.com.br/9vtiqoP", // Básico, R$ 27,00 (bump Hinos já ligado)
+  checkoutCompleto:      "https://pay.kiwify.com.br/fETUyC9",  // Piano Completo, R$ 47,00
+  checkoutCompletoPromo: "https://pay.kiwify.com.br/3UB2a7I",  // Piano Completo, R$ 37,00, só do pop-up
+  minutos:  10,               // duração do contador
+  whatsapp: "5531987428641",
+  pixel:    "2928692370820724", // Pixel do piano
+  video:    ""
 };
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -112,9 +116,41 @@ window.CONFIG = {
   .zap { position:fixed; right:16px; bottom:16px; background:#25d366; color:#fff; border-radius:99px; padding:12px 16px; font-weight:800; text-decoration:none; box-shadow:0 4px 12px rgba(0,0,0,.2); font-size:15px; z-index:9; }
   footer { background:var(--navy); color:#9fb2c8; text-align:center; font-size:12px; padding:24px 22px 90px; line-height:1.8; }
   footer a { color:#9fb2c8; }
+
+  .rasc { background:#ffe27a; color:#4d3a00; text-align:center; font-size:14px; font-weight:700; padding:8px 14px; }
+  .plano .preco b, .nw { white-space:nowrap; }
+  .plano h3 { font-size:23px; margin:0 0 4px; }
+  .plano .sub { margin:0 0 14px; font-size:15px; color:var(--mut); }
+  .basico-card { border:1.5px solid var(--line); box-shadow:none; }
+  .completo-card { position:relative; padding-top:30px; margin-top:28px; }
+  .fita { position:absolute; top:-14px; left:20px; background:var(--gold); color:var(--navy); font-size:12px; font-weight:800; letter-spacing:1px; text-transform:uppercase; border-radius:99px; padding:5px 12px; }
+  .botao.claro { background:#fff; color:var(--blue); border:2px solid var(--blue); box-shadow:none; }
+  .botao.claro small { color:var(--mut); }
+  .soma { font-size:14px; color:var(--mut); margin:6px 0 0; }
+  button.botao { font-family:inherit; border:0; cursor:pointer; }
+
+  dialog.pop { border:0; padding:0; width:min(440px,calc(100vw - 24px)); max-height:calc(100dvh - 24px); border-radius:22px; color:var(--ink); overflow:auto; box-shadow:0 24px 70px rgba(0,0,0,.45); }
+  dialog.pop::backdrop { background:rgba(10,20,34,.74); }
+  .pop .topo { background:var(--navy); color:#fff; text-align:center; padding:18px 48px 16px; }
+  .pop .unica { display:inline-block; background:var(--gold); color:var(--navy); font-size:13px; font-weight:800; letter-spacing:1px; text-transform:uppercase; border-radius:99px; padding:4px 14px; }
+  .pop .rel { font-size:44px; font-weight:800; line-height:1.1; font-variant-numeric:tabular-nums; margin:8px 0 0; }
+  .pop .topo p { margin:0; font-size:14px; color:#c9d6e6; }
+  .pop .x { position:absolute; right:6px; top:6px; width:44px; height:44px; border:0; background:transparent; color:#fff; font-size:28px; line-height:1; cursor:pointer; }
+  .pop .corpo { padding:18px 20px 20px; }
+  .pop h2 { font-size:25px; margin:0 0 12px; text-align:center; }
+  .pop .ck { font-size:16px; }
+  .pop .valor { text-align:center; margin:12px 0 0; }
+  .pop .valor s { color:var(--mut); font-size:16px; }
+  .pop .valor b { display:block; font-family:"Fraunces",serif; font-size:44px; line-height:1.05; color:var(--cta2); }
+  .pop .botao { margin-top:14px; }
+  .pop .nao { display:block; width:100%; margin:14px 0 0; padding:12px; background:none; border:0; font:inherit; font-size:16px; color:var(--mut); text-decoration:underline; cursor:pointer; }
+  .pop button:focus-visible, .botao:focus-visible { outline:3px solid var(--gold); outline-offset:2px; }
+  .toast { position:fixed; left:50%; bottom:80px; transform:translateX(-50%); background:#14243a; color:#fff; border-radius:12px; padding:12px 16px; font-size:15px; width:min(420px,calc(100vw - 32px)); text-align:center; z-index:99; }
+  [hidden] { display:none !important; }
 </style>
 </head>
 <body>
+<div class="rasc" id="rasc" hidden>RASCUNHO · não publicado · os botões não abrem pagamento</div>
 <svg width="0" height="0" style="position:absolute">
   <symbol id="i-qr" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM20 14v.01M14 20h.01M17 20h4v-3"/></symbol>
   <symbol id="i-card" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></symbol>
@@ -133,7 +169,7 @@ window.CONFIG = {
     <div class="foto"><img src="img/topo.jpg" width="1080" height="1350" alt="Mãos tocando piano em casa, com luz da janela"><span class="ilus">Imagem ilustrativa</span><div class="leg">15 minutos por dia, no piano de casa ou no teclado</div></div>
     <p style="margin:0 0 10px">15 minutos por dia, um treino por dia. Seguindo o plano, a sua primeira música, o Hino da Alegria, sai já no <b style="color:#fff">5º dia</b>. No 10º, as duas mãos juntas. No 21º, hinos com melodia e acorde. <b style="color:#fff">Qualquer um consegue, seguindo o plano.</b></p>
     <p style="margin:0;font-size:15px">Cada música vem escrita como você fala: Mi, Mi, Fá, Sol… com o número do dedo. Sem partitura.</p>
-    <a class="botao comprar" href="#oferta">QUERO TOCAR EM 21 DIAS<small>R$ 27,00 · 15 min por dia · acesso imediato</small></a>
+    <a class="botao" href="#oferta">QUERO TOCAR EM 21 DIAS<small>A partir de R$ 27,00 · 15 min por dia · acesso imediato</small></a>
     <div class="trust"><span><svg class="i"><use href="#i-qr"/></svg>Pix</span><span><svg class="i"><use href="#i-card"/></svg>Cartão</span><span><svg class="i"><use href="#i-shield"/></svg>Garantido: 7 dias ou seu dinheiro de volta</span></div>
   </div>
 </header>
@@ -182,27 +218,40 @@ window.CONFIG = {
     <div class="pg"><div class="ic">M</div><div><b>Maria, 34 anos</b><p>“Nunca tinha tocado nada. No 5º dia já toquei o Hino da Alegria. O método é muito claro, só com o nome das notas.”</p></div></div>
     <div class="pg"><div class="ic">J</div><div><b>João, 42 anos</b><p>“Comprei o teclado e não sabia por onde começar. Em 21 dias já estava tocando hinos com as duas mãos. Valeu muito.”</p></div></div>
     <div class="pg"><div class="ic">A</div><div><b>Ana, 28 anos</b><p>“Achei que partitura era impossível. Esse plano me mostrou que dá para começar pelo nome das notas e progredir rápido.”</p></div></div>
-    <a class="botao comprar" href="#oferta">QUERO COMEÇAR AGORA<small>R$ 27,00 · garantia de 7 dias</small></a>
+    <a class="botao" href="#oferta">QUERO COMEÇAR AGORA<small>A partir de R$ 27,00 · garantia de 7 dias</small></a>
   </div>
 </section>
 
 <section class="oferta" id="oferta">
   <div class="wrap">
     <div class="eyebrow">O que você recebe</div>
-    <h2>O plano de 21 dias por R$ 27,00</h2>
-    <div class="card">
+    <h2>O plano de 21 dias a partir de R$ 27,00</h2>
+    <div class="card plano basico-card">
+      <h3>Básico</h3>
+      <p class="sub">O caderno com o plano de 21 dias</p>
       <div class="ck"><svg class="i"><use href="#i-check"/></svg><div>Caderno Primeiros Passos no Piano (PDF), com as músicas pelo nome das notas</div></div>
       <div class="ck"><svg class="i"><use href="#i-check"/></svg><div>Os acordes de Dó, Fá e Sol e 2 hinos com as duas mãos</div></div>
       <div class="ck"><svg class="i"><use href="#i-check"/></svg><div>Plano de 21 dias: um treino de 15 minutos por dia, com tabela para marcar</div></div>
       <div class="ck"><svg class="i"><use href="#i-check"/></svg><div>Para ler no celular, no tablet ou imprimir</div></div>
       <div class="preco"><b>R$ 27,00</b><span>pagamento único</span></div>
-      <a class="botao comprar" href="#oferta">QUERO TOCAR EM 21 DIAS<small>Pix ou cartão · acesso imediato</small></a>
+      <a class="botao claro" id="btBasico" href="#oferta">QUERO O BÁSICO<small>Pix ou cartão · acesso imediato</small></a>
+    </div>
+    <div class="card plano completo-card" id="completo">
+      <span class="fita">3 materiais juntos</span>
+      <h3>Completo</h3>
+      <p class="sub">O caderno, os hinos e os acordes para acompanhar quem canta</p>
+      <div class="ck"><svg class="i"><use href="#i-check"/></svg><div><b>Tudo do Básico:</b> o caderno com o plano de 21 dias</div></div>
+      <div class="ck"><svg class="i"><use href="#i-check"/></svg><div><b>Hinos de Sempre no Piano:</b> 6 hinos em domínio público, com as notas pelo nome e os acordes, sem letra</div></div>
+      <div class="ck"><svg class="i"><use href="#i-check"/></svg><div><b>Tocar e Cantar:</b> os 11 acordes mais usados e 4 jeitos de acompanhar quem canta</div></div>
+      <div class="preco"><b>R$ 47,00</b><span>pagamento único</span></div>
+      <p class="soma">Comprados separados, os três somam <span class="nw">R$ 56,80</span>.</p>
+      <a class="botao" id="btCompleto" href="#oferta">QUERO O COMPLETO<small>Pix ou cartão · acesso imediato</small></a>
     </div>
     <div class="card" style="border:1.5px solid var(--line);box-shadow:none">
       <div class="bfoto"><img src="img/hinos.jpg" width="900" height="620" alt="Hinário aberto sobre o piano" loading="lazy"><span class="ilus">Imagem ilustrativa</span><img class="mini" src="img/capa-hinos.jpg" width="480" height="720" alt="Capa do Hinos de Sempre no Piano" loading="lazy"></div>
       <span class="selo-bump">Opcional no pagamento</span><br>
-      <b style="font-family:Fraunces,serif;font-size:20px">Quer os hinos também?</b>
-      <p style="margin:6px 0 0;font-size:15px;color:var(--mut)">Na página de pagamento aparece uma caixinha opcional: <b>Hinos de Sempre no Piano</b> por R$ 9,90 a mais. São 6 hinos em domínio público, com as notas pelo nome e os acordes, sem letra.</p>
+      <b style="font-family:Fraunces,serif;font-size:20px">No Básico, quer só os hinos a mais?</b>
+      <p style="margin:6px 0 0;font-size:15px;color:var(--mut)">Na página de pagamento do Básico aparece uma caixinha opcional: <b>Hinos de Sempre no Piano</b> por R$ 9,90 a mais. São 6 hinos em domínio público, com as notas pelo nome e os acordes, sem letra.</p>
     </div>
     <div class="garantia"><svg class="i"><use href="#i-shield"/></svg><div><b>7 dias de garantia</b><br>Se não gostar, devolvemos 100% do valor. Sem perguntas.</div></div>
   </div>
@@ -235,6 +284,23 @@ window.CONFIG = {
   </div>
 </section>
 
+<dialog class="pop" id="pop" aria-labelledby="popT">
+  <div class="topo">
+    <button class="x" id="popX" type="button" aria-label="Fechar">×</button>
+    <div id="topoVale"><span class="unica">Oferta única</span><div class="rel" id="rel" role="timer">10:00</div><p>Quando o tempo acabar, este desconto não volta.</p></div>
+    <div id="topoFim" hidden><span class="unica">Tempo esgotado</span><p style="margin-top:8px">O desconto acabou. O Completo voltou ao preço normal.</p></div>
+  </div>
+  <div class="corpo">
+    <h2 id="popT">Leve o Completo por mais <span class="nw">R$ 10,00</span></h2>
+    <div class="ck"><svg class="i"><use href="#i-check"/></svg><div>O caderno com o plano de 21 dias</div></div>
+    <div class="ck"><svg class="i"><use href="#i-check"/></svg><div><b>Mais 6 hinos</b> com as notas pelo nome e os acordes</div></div>
+    <div class="ck"><svg class="i"><use href="#i-check"/></svg><div><b>Mais 11 acordes</b> e 4 jeitos de acompanhar quem canta</div></div>
+    <div class="valor"><span id="de">De <s>R$ 47,00</s> por</span><b id="por">R$ 37,00</b></div>
+    <button class="botao" id="popSim" type="button">QUERO O COMPLETO<small>Pix ou cartão · 7 dias de garantia</small></button>
+    <button class="nao" id="popNao" type="button">Não, quero só o caderno por <span class="nw">R$ 27,00</span></button>
+  </div>
+</dialog>
+
 <a class="zap" id="zap" href="https://wa.me/5531987428641" target="_blank" rel="noopener">Falar no WhatsApp</a>
 
 <footer>
@@ -264,12 +330,57 @@ window.CONFIG = {
   var utm = new URLSearchParams(location.search), passa = new URLSearchParams();
   ["utm_source","utm_medium","utm_campaign","utm_term","utm_content"].forEach(function (k) { if (utm.get(k)) passa.set(k, utm.get(k)); });
   var extra = passa.toString();
-  var link = c.checkout + (extra ? (c.checkout.indexOf("?") > -1 ? "&" : "?") + extra : "");
-  document.querySelectorAll(/^https:\/\//.test(c.checkout) ? ".comprar" : ".nada").forEach(function (a) {
-    a.href = link;
-    a.addEventListener("click", function () {
-      if (pixelOk) fbq("track", "InitiateCheckout", { content_name: "Primeiros Passos no Piano", content_ids: ["piano-caderno"], content_type: "product", value: 27.00, currency: "BRL", num_items: 1 });
-    });
+  function el(id) { return document.getElementById(id); }
+  function evento(tipo, nome, dados) { if (pixelOk) fbq(tipo, nome, dados); }
+  function aviso(txt) {
+    var d = document.createElement("div"); d.className = "toast"; d.setAttribute("role", "status"); d.textContent = txt;
+    document.body.appendChild(d); setTimeout(function () { d.remove(); }, 4500);
+  }
+  var PLANOS = {
+    basico:   { url: c.checkout,              valor: 27.00, id: "piano-caderno",        nome: "Primeiros Passos no Piano" },
+    completo: { url: c.checkoutCompleto,      valor: 47.00, id: "piano-completo",       nome: "Piano Completo" },
+    promo:    { url: c.checkoutCompletoPromo, valor: 37.00, id: "piano-completo",       nome: "Piano Completo (pop-up)" }
+  };
+  function comprar(qual) {
+    var p = PLANOS[qual];
+    evento("track", "InitiateCheckout", { content_name: p.nome, content_ids: [p.id], content_type: "product", value: p.valor, currency: "BRL", num_items: 1 });
+    if (c.rascunho) { fechar(); aviso("Rascunho: aqui abriria o pagamento de " + p.nome + ", R$ " + p.valor.toFixed(2).replace(".", ",") + "."); return; }
+    location.href = p.url + (extra ? (p.url.indexOf("?") > -1 ? "&" : "?") + extra : "");
+  }
+  var ok = function (u) { return /^https:\/\//.test(u); };
+  var temCompleto = c.rascunho || (ok(c.checkoutCompleto) && ok(c.checkoutCompletoPromo));
+  if (c.rascunho) el("rasc").hidden = false;
+  if (!temCompleto) el("completo").hidden = true;
+
+  /* Contador de verdade: o prazo começa na 1ª vez que o pop-up abre e fica guardado no aparelho.
+     Recarregar a página não reinicia. Depois de zerar, o pop-up não aparece mais e só vale o preço normal. */
+  var CHAVE = "piano_oferta_unica_fim", memoria = 0, relogio = null, pop = el("pop"), acabou = false;
+  function lerFim() { try { return +localStorage.getItem(CHAVE) || memoria; } catch (e) { return memoria; } }
+  function gravarFim(v) { memoria = v; try { localStorage.setItem(CHAVE, v); } catch (e) {} }
+  function fechar() { if (pop.open) pop.close(); }
+  function pintar() {
+    var s = Math.max(0, Math.ceil((lerFim() - Date.now()) / 1000));
+    el("rel").textContent = String(Math.floor(s / 60)).padStart(2, "0") + ":" + String(s % 60).padStart(2, "0");
+    if (s > 0 || acabou) return;
+    acabou = true; clearInterval(relogio);
+    el("topoVale").hidden = true; el("topoFim").hidden = false; el("de").hidden = true;
+    el("por").textContent = "R$ 47,00"; el("popT").textContent = "O Completo ainda está à venda";
+  }
+  function abrir() {
+    if (!lerFim()) { gravarFim(Date.now() + c.minutos * 60000); evento("trackCustom", "PopupCompletoVisto", { value: 37.00, currency: "BRL" }); }
+    pintar(); clearInterval(relogio); relogio = setInterval(pintar, 250);
+    pop.showModal(); pop.scrollTop = 0;
+  }
+  pop.addEventListener("close", function () { if (!pop.open) clearInterval(relogio); });
+  pop.addEventListener("click", function (e) { if (e.target === pop) fechar(); });
+  el("popX").addEventListener("click", fechar);
+  el("popSim").addEventListener("click", function () { pintar(); comprar(acabou ? "completo" : "promo"); });
+  el("popNao").addEventListener("click", function () { comprar("basico"); });
+  el("btCompleto").addEventListener("click", function (e) { e.preventDefault(); comprar("completo"); });
+  el("btBasico").addEventListener("click", function (e) {
+    e.preventDefault();
+    var fim = lerFim();
+    if (temCompleto && pop.showModal && (!fim || fim > Date.now())) abrir(); else comprar("basico");
   });
   var zap = document.getElementById("zap");
   zap.href = "https://wa.me/" + c.whatsapp + "?text=" + encodeURIComponent("Oi! Tenho uma dúvida sobre o Primeiros Passos no Piano.");
