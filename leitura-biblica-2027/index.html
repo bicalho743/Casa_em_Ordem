@@ -89,6 +89,8 @@ window.CONFIG = {
   .plano.completo { border:2.5px solid var(--verde); box-shadow:0 10px 30px rgba(36,69,62,.14); padding-top:30px; }
   .plano h3 { margin:0 0 4px; font-size:23px; }
   .plano .sub { color:var(--mut); font-size:15px; margin:0 0 12px; }
+  .trio { display:grid; grid-template-columns:repeat(3,1fr); gap:8px; margin:0 0 12px; }
+  .trio img { width:100%; height:auto; border-radius:10px; }
   .plano ul { list-style:none; padding:0; margin:0 0 12px; }
   .plano li { padding:5px 0 5px 26px; position:relative; font-size:15px; }
   .plano li:before { content:"✓"; position:absolute; left:2px; color:var(--cta); font-weight:900; }
@@ -217,6 +219,7 @@ window.CONFIG = {
         <span class="fita">4 materiais juntos</span>
         <h3>Completo</h3>
         <p class="sub">O pacote e os 3 guias extras</p>
+        <div class="trio"><img src="img/c1-biblia-explicada.jpg" alt="Bíblia explicada livro por livro" width="600" height="500" loading="lazy"><img src="img/c2-caderno-oracao.jpg" alt="Caderno de oração para mulheres" width="600" height="500" loading="lazy"><img src="img/c3-chatgpt-biblia.jpg" alt="Como usar o ChatGPT para estudar a Bíblia" width="600" height="500" loading="lazy"></div>
         <ul>
           <li><b>Tudo do Básico:</b> os 5 formatos e os 3 bônus</li>
           <li><b>Bíblia explicada livro por livro:</b> um resumo curto de cada livro</li>
